@@ -2,6 +2,8 @@
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
+# IntelliJ IDEA plugin settings
+.idea/material_theme_project_new.xml
 
 ### Kotlin ###
 .kotlin
